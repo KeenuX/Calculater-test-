@@ -1,0 +1,1 @@
+A simpple starter Calc
